@@ -28,4 +28,4 @@ python3 -m pydoc -w MojaKlasa
 python3 -m pydoc -w MojModul/MojaKlasa
 ````````````````````````````````````````
 
-Wynik
+# Wynik
